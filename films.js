@@ -4,7 +4,7 @@ const films=[
   "title": "澳門至新加坡首航儀式|澳门至新加坡首航仪式|Macao to Singapore · Inaugural flight",
   "ig": "",
   "g": 0,
-  "img": "images/airmacau-singapore-launch-full.webp",
+  "img": "images/airport.webp",
   "duration": "00:42"
  },
  {
@@ -12,7 +12,7 @@ const films=[
   "title": "橫琴代表處開幕|横琴代表处开幕|Hengqin office opening",
   "ig": "",
   "g": 0,
-  "img": "images/airmacau-hengqin-opening-full.webp",
+  "img": "images/hengqin.jpg",
   "duration": "01:04"
  },
  {
